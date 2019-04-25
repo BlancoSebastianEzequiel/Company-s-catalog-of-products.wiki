@@ -1,0 +1,14 @@
+Instalar Python 2.7: ```pyenv install 2.7```
+
+Configurar un entorno virtual para el proyecto: ```pyenv virtualenv 2.7 company-s-catalog-of-products```
+
+Crear un archivo ```.python-version``` en el root del directorio del proyecto y escribir en la primera linea del archivo ```company-s-catalog-of-products``` para que el entorno se active automáticamente.
+
+## Pycharm - Configurar instalación de dependencias
+Para que las dependencias instaladas en nuestro entorno virtual sean reflejadas en nuestra ide de pycharm debemos:  
+* Entrar a ```settings -> Project: Datacenter -> Project interpreter```.  
+* Luego tocar ```rueda de herramientas -> add```.  
+* Luego seleccionar ```new enviroment -> Location -> /home/<username>/path/to/Datacenter/venv```.
+
+## Instalar dependencias: 
+* ```sh scripts/install.sh```
