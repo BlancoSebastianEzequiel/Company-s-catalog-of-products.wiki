@@ -1,6 +1,6 @@
-Instalar Python 2.7: ```pyenv install 2.7```
+Instalar Python 3.6.6 : ```pyenv install 3.6.6 ```
 
-Configurar un entorno virtual para el proyecto: ```pyenv virtualenv 2.7 company-s-catalog-of-products```
+Configurar un entorno virtual para el proyecto: ```pyenv virtualenv 3.6.6 company-s-catalog-of-products```
 
 Crear un archivo ```.python-version``` en el root del directorio del proyecto y escribir en la primera linea del archivo ```company-s-catalog-of-products``` para que el entorno se active automáticamente.
 
