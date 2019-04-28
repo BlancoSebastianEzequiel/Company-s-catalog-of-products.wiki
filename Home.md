@@ -11,6 +11,6 @@ El primer comando levanta la imagen y el segundo solo levanta el proceso. Si hub
 
 ## Tests
 
-Para que los test corrar se deberia mockear la base de datos. Como no se hizo, de debe instalar mongodb. oara eso ver [aqui](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/MongoDB)
+Para que los test corrar se deberia mockear la base de datos. Como no se hizo, de debe instalar mongodb. Para eso ver [aqui](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/MongoDB)
 
 Para correr los test se debe ejecutar el siguiente comando: ```sh scripts/test.sh```
