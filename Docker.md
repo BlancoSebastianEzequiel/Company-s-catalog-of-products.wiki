@@ -4,7 +4,7 @@ Comandos utiles
 ```docker-compose build``` [Lee Archivo docker-compose.yml Y RECONFIGURA los servicios en caso de haber algun cambio].  
 ```docker ps``` [lista los contenedores iniciados]  
 ```docker ps -a``` [lista todos los contenedores]  
-```docker sto```p 'nombre_or_id_container' [detiene un contenedor o varios]  
+```docker stop 'nombre_or_id_container'``` [detiene un contenedor o varios]  
 ```docker stop $(docker ps -a -q)``` [detiene todos los contenedores que se estan ejecutando]  
 ```docker start 'nombre_or_id_container'``` [inicia un contenedor o varios]  
 ```docker restart 'nombre_or_id_container'``` [reinicia un contenedor o varios]  
