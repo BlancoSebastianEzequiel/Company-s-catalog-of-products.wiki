@@ -9,6 +9,8 @@ Luego, cada vez que se quiera levantar el docker de nuevo, corremos el siguiente
  
 El primer comando levanta la imagen y el segundo solo levanta el proceso. Si hubuera un cambio en las dependencias a instalar en el archivo ```requirements.txt``` se deberia correr el primer comando
 
+ver [comandos](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/Docker)
+
 ## Tests
 
 Para que los test corrar se deberia mockear la base de datos. Como no se hizo, de debe instalar mongodb. Para eso ver [aqui](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/MongoDB)
