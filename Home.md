@@ -7,7 +7,7 @@ Si se quiere levantar el proceso dockerizado correr el siguiente comando:
 Luego, cada vez que se quiera levantar el docker de nuevo, corremos el siguiente comando:  
 ```sh scripts/run_docker.sh``` 
  
-El primer comando levanta la imagen y el segundo solo levanta el proceso. Si hubuera un cambio en las dependencias a instalar en el archivo ```requirements.txt``` se deberia correr el primer comando
+El primer comando levanta la imagen y el segundo solo levanta el proceso. Si hubiera un cambio en las dependencias a instalar en el archivo ```requirements.txt``` se deberia correr el primer comando
 
 Ver [comandos](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/Docker)
 
