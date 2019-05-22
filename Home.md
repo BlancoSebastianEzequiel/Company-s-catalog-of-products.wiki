@@ -25,4 +25,4 @@ Donde:
 * __ok:__ Si es verdadero quiere decir que la consulta fue exitosa. De lo contrario es falso
 * __status:__ es el estado http de la consulta
 
-RECORDAR: En caso de éxito para los metodos ```POST``` Y ```PATCH```, el status es ```CREATED```. Para el resto, el status de éxito es ```OK```
+__RECORDAR:__ En caso de éxito para los métodos ```POST``` y ```PATCH```, el status es ```CREATED```. Para el resto, el status de éxito es ```OK```
