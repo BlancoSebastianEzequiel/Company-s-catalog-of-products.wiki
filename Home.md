@@ -24,3 +24,5 @@ Donde:
 * __data:__ se coloca la informacion que se quiere trasmitir.
 * __ok:__ Si es verdadero quiere decir que la consulta fue exitosa. De lo contrario es falso
 * __status:__ es el estado http de la consulta
+
+RECORDAR: En caso de éxito para los metodos ```POST``` Y ```PATCH```, el status es ```CREATED```. Para el resto, el status de éxito es ```OK```
