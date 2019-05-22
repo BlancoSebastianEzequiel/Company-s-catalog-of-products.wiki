@@ -21,6 +21,6 @@ Para correr los test se debe ejecutar el siguiente comando: ```sh scripts/test.s
 Cuando hacemos un request a un endpoint del servidor debemos tener una respuesta de este estilo:
 ```{'data': some_data, 'ok': True/False}, status```
 Donde:
-* __data__: se coloca la informacion que se quiere trasmitir.
-* __ok__: Si es verdadero quiere decir que la consulta fue exitosa. De lo contrario es falso
-* __status__: es el estado http de la consulta
+* __data:__ se coloca la informacion que se quiere trasmitir.
+* __ok:__ Si es verdadero quiere decir que la consulta fue exitosa. De lo contrario es falso
+* __status:__ es el estado http de la consulta
