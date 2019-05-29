@@ -11,12 +11,6 @@ El primer comando levanta la imagen y el segundo solo levanta el proceso. Si hub
 
 Ver [comandos](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/Docker)
 
-## Tests
-
-Para que los test corrar se deberia mockear la base de datos. Como no se hizo, de debe instalar mongodb. Para eso ver [aqui](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/MongoDB)
-
-Para correr los test se debe ejecutar el siguiente comando: ```sh scripts/test.sh```
-
 ## Protocolo de comunicacion del server
 Cuando hacemos un request a un endpoint del servidor debemos tener una respuesta de este estilo:
 ```{'data': some_data, 'ok': True/False}, status```
