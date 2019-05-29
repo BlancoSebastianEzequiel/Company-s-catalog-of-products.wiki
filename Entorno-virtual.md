@@ -12,3 +12,9 @@ Para que las dependencias instaladas en nuestro entorno virtual sean reflejadas 
 
 ## Instalar dependencias: 
 * ```sh scripts/install.sh```
+
+## Tests
+
+Para que los test corrar se deberia mockear la base de datos. Como no se hizo, de debe instalar mongodb. Para eso ver [aqui](https://github.com/BlancoSebastianEzequiel/Company-s-catalog-of-products/wiki/MongoDB)
+
+Para correr los test se debe ejecutar el siguiente comando: ```sh scripts/test.sh```
