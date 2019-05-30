@@ -6,9 +6,9 @@ Crear un archivo ```.python-version``` en el root del directorio del proyecto y 
 
 ## Pycharm - Configurar instalación de dependencias
 Para que las dependencias instaladas en nuestro entorno virtual sean reflejadas en nuestra ide de pycharm debemos:  
-* Entrar a ```settings -> Project: Datacenter -> Project interpreter```.  
+* Entrar a ```settings -> Project: Company-s-catalog-of-products -> Project interpreter```.  
 * Luego tocar ```rueda de herramientas -> add```.  
-* Luego seleccionar ```new enviroment -> Location -> /home/<username>/path/to/Datacenter/venv```.
+* Luego seleccionar ```new enviroment -> Location -> /home/<username>/path/to/Company-s-catalog-of-products/venv```.
 
 ## Instalar dependencias: 
 * ```sh scripts/install.sh```
