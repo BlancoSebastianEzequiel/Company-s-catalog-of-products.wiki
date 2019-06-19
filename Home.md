@@ -20,3 +20,10 @@ Donde:
 * __status:__ es el estado http de la consulta
 
 __RECORDAR:__ En caso de éxito para los métodos ```POST``` y ```PATCH```, el status es ```CREATED```. Para el resto, el status de éxito es ```OK```
+
+## Reglas para el nombre del branch
+
+Cada branch tiene que tener el numero del issue al cual corresponde y seguido de
+guión medio, el nombre del branch que puede ser el mismo nombre que el issue. Por 
+ejemplo: ```1-nombre-del-branch```. Si el branch hace referencia a dos issues,
+se puede escribir como: ```1-2-nombre-del-branch```.
